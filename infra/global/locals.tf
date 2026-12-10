@@ -3,8 +3,8 @@ locals {
   project   = "gallery"
   namespace = "${local.org}-${local.project}"
 
-  github = { 
-    owner = "Jin-0-2"
+  github = {
+    owner    = "Jin-0-2"
     owner_id = "85381345"
     # owner    = "{GITHUB_ACCOUNT_NAME}"
     # owner_id = "{GITHUB_ACCOUNT_ID}"
